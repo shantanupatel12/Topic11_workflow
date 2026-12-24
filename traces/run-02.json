@@ -1,0 +1,65 @@
+[
+  {
+    "ts": 1798091541.95,
+    "run_id": "run-02",
+    "step": "ingest",
+    "status": "started",
+    "attempt": 0,
+    "duration_ms": 0.0,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.95,
+    "run_id": "run-02",
+    "step": "ingest",
+    "status": "ok",
+    "attempt": 1,
+    "duration_ms": 0.11,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.951,
+    "run_id": "run-02",
+    "step": "validate",
+    "status": "started",
+    "attempt": 0,
+    "duration_ms": 0.0,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.951,
+    "run_id": "run-02",
+    "step": "validate",
+    "status": "ok",
+    "attempt": 1,
+    "duration_ms": 0.01,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.952,
+    "run_id": "run-02",
+    "step": "classify",
+    "status": "started",
+    "attempt": 0,
+    "duration_ms": 0.0,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.973,
+    "run_id": "run-02",
+    "step": "classify",
+    "status": "retry",
+    "attempt": 1,
+    "duration_ms": 0.01,
+    "idempotency_key": null
+  },
+  {
+    "ts": 1798091541.973,
+    "run_id": "run-02",
+    "step": "classify",
+    "status": "dead_letter",
+    "attempt": 2,
+    "duration_ms": 0.04,
+    "idempotency_key": null
+  }
+]

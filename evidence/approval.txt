@@ -1,0 +1,21 @@
+$ python main.py run inv-1
+[ok] ingest attempt 1
+[ok] validate attempt 1
+[ok] classify attempt 1
+[ok] check_amount attempt 1
+[pause] review awaiting approval
+result: paused
+
+$ python main.py approve inv-1
+approved review for inv-1
+
+$ python main.py run inv-1
+[skip] ingest already done
+[skip] validate already done
+[skip] classify already done
+[skip] check_amount already done
+[ok] review attempt 1
+[ok] post attempt 1
+[ok] archive attempt 1
+[ok] notify attempt 1
+result: done

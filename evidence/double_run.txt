@@ -1,0 +1,65 @@
+AFTER FIRST RUN
+side_effects.json (3 effects):
+{
+  "405e8558513e845762d0": {
+    "run_id": "inv-1",
+    "step": "archive",
+    "total": 2450.0
+  },
+  "662475631f0d0715fbe9": {
+    "run_id": "inv-1",
+    "step": "post",
+    "total": 2450.0
+  },
+  "9bd8927c277a390ab6be": {
+    "run_id": "inv-1",
+    "step": "notify",
+    "total": 2450.0
+  }
+}
+
+SECOND RUN, SAME run_id
+$ python main.py run inv-1
+[skip] ingest already done
+[skip] validate already done
+[skip] classify already done
+[skip] check_amount already done
+[skip] review already done
+[skip] post already done
+[skip] archive already done
+[skip] notify already done
+result: done
+
+SAME DOCUMENT, NEW run_id
+$ python main.py approve inv-2
+approved review for inv-2
+$ python main.py run inv-2
+[ok] ingest attempt 1
+[ok] validate attempt 1
+[ok] classify attempt 1
+[ok] check_amount attempt 1
+[ok] review attempt 1
+[ok] post attempt 1
+[ok] archive attempt 1
+[ok] notify attempt 1
+result: done
+
+AFTER ALL RUNS
+side_effects.json (3 effects):
+{
+  "405e8558513e845762d0": {
+    "run_id": "inv-1",
+    "step": "archive",
+    "total": 2450.0
+  },
+  "662475631f0d0715fbe9": {
+    "run_id": "inv-1",
+    "step": "post",
+    "total": 2450.0
+  },
+  "9bd8927c277a390ab6be": {
+    "run_id": "inv-1",
+    "step": "notify",
+    "total": 2450.0
+  }
+}

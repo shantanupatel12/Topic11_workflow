@@ -1,0 +1,119 @@
+{
+  "before": {
+    "ingest": {
+      "runs": 30,
+      "success_rate": 1.0,
+      "mean_attempts": 1.07,
+      "p95_ms": 0.15,
+      "dead_letters": 0
+    },
+    "validate": {
+      "runs": 30,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.03,
+      "dead_letters": 0
+    },
+    "classify": {
+      "runs": 30,
+      "success_rate": 0.867,
+      "mean_attempts": 1.23,
+      "p95_ms": 0.16,
+      "dead_letters": 4
+    },
+    "check_amount": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.02,
+      "dead_letters": 0
+    },
+    "review": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.0,
+      "dead_letters": 0
+    },
+    "post": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.12,
+      "p95_ms": 6.22,
+      "dead_letters": 0
+    },
+    "archive": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.19,
+      "p95_ms": 6.15,
+      "dead_letters": 0
+    },
+    "notify": {
+      "runs": 26,
+      "success_rate": 0.692,
+      "mean_attempts": 1.54,
+      "p95_ms": 6.96,
+      "dead_letters": 8
+    }
+  },
+  "after": {
+    "ingest": {
+      "runs": 30,
+      "success_rate": 1.0,
+      "mean_attempts": 1.07,
+      "p95_ms": 0.19,
+      "dead_letters": 0
+    },
+    "validate": {
+      "runs": 30,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.03,
+      "dead_letters": 0
+    },
+    "classify": {
+      "runs": 30,
+      "success_rate": 0.867,
+      "mean_attempts": 1.23,
+      "p95_ms": 0.16,
+      "dead_letters": 4
+    },
+    "check_amount": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.03,
+      "dead_letters": 0
+    },
+    "review": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.0,
+      "p95_ms": 0.0,
+      "dead_letters": 0
+    },
+    "post": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.12,
+      "p95_ms": 6.09,
+      "dead_letters": 0
+    },
+    "archive": {
+      "runs": 26,
+      "success_rate": 1.0,
+      "mean_attempts": 1.19,
+      "p95_ms": 6.06,
+      "dead_letters": 0
+    },
+    "notify": {
+      "runs": 26,
+      "success_rate": 0.885,
+      "mean_attempts": 2.15,
+      "p95_ms": 6.36,
+      "dead_letters": 3
+    }
+  },
+  "weakest": "notify"
+}

@@ -1,0 +1,5 @@
+INVOICE
+Vendor: Apex Cloud Services
+Invoice No: ACS-881
+Hosting, December
+Total: Rs 12000

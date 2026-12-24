@@ -1,0 +1,23 @@
+[ok] ingest attempt 1
+[ok] validate attempt 1
+[ok] classify attempt 1
+[ok] check_amount attempt 1
+[ok] review attempt 1
+[ok] post attempt 1
+[ok] archive attempt 1
+[ok] notify attempt 1
+[ok] ingest attempt 1
+[ok] validate attempt 1
+[ok] classify attempt 1
+[ok] check_amount attempt 1
+[ok] review attempt 1
+[ok] post attempt 1
+[retry] notify attempt 1: induced failure in notify
+[ok] archive attempt 1
+[dead-letter] notify after 2 attempts
+[undo] archive
+[undo] post
+result: failed
+ledger before saga run: 3 effects
+ledger after compensation: 3 effects
+identical to prior state: True

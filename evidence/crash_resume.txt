@@ -1,0 +1,14 @@
+$ python main.py run crash-1
+[ok] ingest attempt 1
+[ok] validate attempt 1
+[ok] classify attempt 1
+[hang] waiting to be killed
+--- process KILLED (return code -9) ---
+
+$ python main.py run crash-1
+[skip] ingest already done
+[skip] validate already done
+[skip] classify already done
+[ok] check_amount attempt 1
+[pause] review awaiting approval
+result: paused
